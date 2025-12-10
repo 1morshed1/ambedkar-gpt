@@ -1,0 +1,21 @@
+# Core LangChain for RAG pipeline
+langchain==0.1.0
+langchain-community==0.0.10
+
+# Local LLM via Ollama - using available version
+ollama==0.6.1
+
+# Embeddings model (all-MiniLM-L6-v2)
+sentence-transformers==2.7.0
+
+# Vector database - compatible version with ollama 0.6.1
+chromadb==0.5.0
+
+# Configuration and environment
+python-dotenv==1.0.0
+
+# Enhanced logging (optional but recommended)
+loguru==0.7.2
+
+# Text processing utilities
+pypdf==4.2.0
